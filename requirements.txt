@@ -1,0 +1,4 @@
+# Python dependencies for the tools/ generators and validator.
+# design.py uses only the standard library; the KiCad emitters/validator need kiutils.
+# Pinned exactly because the generators rely on kiutils' internal object model.
+kiutils==1.4.8

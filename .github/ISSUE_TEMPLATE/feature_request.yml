@@ -1,0 +1,39 @@
+name: "✨ Feature / design request"
+description: "Propose a design change, a new part/footprint, or a tooling improvement."
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: The motivation or use case.
+      placeholder: "It would help if the design also supported ..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should change in `tools/design.py` or the generators?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - "design.py (parts / nets / placement)"
+        - "gen_pcb.py (footprints / board)"
+        - "gen_sch.py (symbols / schematic)"
+        - "validator / CI"
+        - "docs"
+        - "other"
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: "This could affect mains isolation / creepage / protection (I've noted it above)."
+          required: false

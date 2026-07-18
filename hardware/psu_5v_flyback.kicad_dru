@@ -1,0 +1,23 @@
+(version 1)
+# Custom design rules for the 230 VAC transformerless-style isolated flyback PSU.
+# Mains isolation: reinforced insulation @ 250 VAC, PD2 (IEC 62368-1) -> >= 6 mm.
+# KiCad 7/8/9 loads this automatically when the file sits next to the board.
+
+(rule "Mains isolation (primary <-> secondary)"
+    (condition "A.NetClass == 'Primary' && B.NetClass == 'Secondary'")
+    (constraint clearance (min 6.0mm))
+    (constraint physical_clearance (min 6.0mm)))
+
+(rule "Mains isolation hole-to-hole across barrier"
+    (condition "A.NetClass == 'Primary' && B.NetClass == 'Secondary'")
+    (constraint hole_to_hole (min 6.0mm)))
+
+# Extra spacing between high-voltage primary nets themselves (~325 VDC bus).
+(rule "HV primary spacing"
+    (condition "A.NetClass == 'Primary' && B.NetClass == 'Primary'")
+    (constraint clearance (min 0.5mm)))
+
+# Min annular ring / track for the HV bus.
+(rule "HV track width"
+    (condition "A.NetClass == 'Primary'")
+    (constraint track_width (min 0.4mm)))

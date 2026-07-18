@@ -1,0 +1,45 @@
+name: "🐞 Bug report"
+description: "A generator error, a validator false pass/fail, a KiCad load problem, or a wrong value."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report! For a **safety-critical mains/isolation defect**, please do **not**
+        file it publicly — email g.akashvarma@gmail.com first (see SECURITY.md).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you observe, and what did you expect instead?
+      placeholder: "validate.py reported ... but the design says ..."
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Exact commands.
+      placeholder: |
+        1. python3 -m venv venv && source venv/bin/activate
+        2. pip install -r requirements.txt
+        3. ./build.sh
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Relevant output
+      description: Paste the `build.sh` / `validate.py` output or KiCad error. Automatically formatted as code.
+      render: text
+    validations:
+      required: false
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python version, KiCad version (if relevant), kiutils version.
+      placeholder: "Ubuntu 24.04 · Python 3.12 · KiCad 8.0 · kiutils 1.4.8"
+    validations:
+      required: false

@@ -1,0 +1,43 @@
+# Python bytecode and packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Virtual environments (recreate with build instructions; never tracked)
+venv/
+.venv/
+env/
+ENV/
+
+# KiCad per-user state, caches, and auto-backups (not source; regenerated locally)
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+*.000
+sym-lib-table-bak
+fp-lib-table-bak
+
+# Third-party vendor datasheets — copyrighted, not redistributed here.
+# Get them from the vendors; see datasheets/README.md for links.
+datasheets/*.pdf
+
+# Local Claude Code / agent settings (machine-local, not project content)
+.claude/
+
+# OS and editor cruft
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+.idea/
+.vscode/
+*.sublime-workspace

@@ -1,0 +1,38 @@
+Qty,References,Value,Description,MPN,Footprint,Side
+1,BR1,MB6S 600V,Bridge rectifier 0.5 A 600 V (RMB6S/MB6S),Taiwan Semi RMB6S / Diodes MB6S,MBS,primary/MAINS
+1,C1,3.3uF 400V,Bulk electrolytic 3.3 uF 400 V,Rubycon 400LLE3R3M or Nichicon UCY2G3R3,ELEC_D10_P5,primary/MAINS
+1,C2,3.3uF 400V,Bulk electrolytic 3.3 uF 400 V (post-filter),Rubycon 400LLE3R3M,ELEC_D10_P5,primary/MAINS
+1,C3,220pF 630V,RCD clamp capacitor 220 pF 630 V C0G,TDK C3216C0G2J221J / Vishay 630V disc,DISC_P5,primary/MAINS
+1,C4,10uF 50V,VDD reservoir electrolytic 10 uF 50 V,Rubycon 50YK10 / Panasonic,ELEC_D5_P2,primary/MAINS
+1,C5,100nF,VDD decoupling 100 nF 50 V,0805 100nF 50V X7R,C0805,primary/MAINS
+1,C6,15nF,COMP loop compensation series C,0805 15nF 50V,C0805,primary/MAINS
+1,C7,2.2nF,COMP high-freq compensation C,0805 2.2nF 50V,C0805,primary/MAINS
+1,C8,470uF 16V,Output bulk electrolytic 470 uF 16 V low-ESR,Rubycon 16ZLH470 / Panasonic FR,ELEC_D8_P3.5,secondary
+1,C9,100uF 16V,Output filter electrolytic 100 uF 16 V,Panasonic EEUFR1C101,ELEC_D6.3_P2.5,secondary
+1,C10,4.7nF,Output HF bypass 4.7 nF,0805 4.7nF 50V,C0805,secondary
+1,C11,2.2nF Y2,Y-class safety cap across isolation barrier,Murata DE2E3KY222MA2B / Vishay VY2,YCAP_P10,primary/MAINS
+1,C12,10nF,Feedback loop compensation cap (FBK->FBMID),0805 10nF 50V,C0805,secondary
+1,D1,STTH1L06,"RCD clamp diode, ultrafast 1 A 600 V, SMA",STMicroelectronics STTH1L06A,SMA,primary/MAINS
+1,D2,STPS2L60,"Output rectifier, Schottky 2 A 60 V, SMA",STMicroelectronics STPS2L60A,SMA,secondary
+1,D3,BAT46,"Aux rectifier, Schottky 100 V, SOD-123",STMicroelectronics BAT46JFILM / BAT46W,SOD123,primary/MAINS
+1,D4,18V 0.5W,"VDD clamp Zener 18 V 0.5 W, SOD-123",Vishay MMSZ5248B,SOD123,primary/MAINS
+1,F1,500mA T,"Fuse, 500 mA slow-blow, 250 VAC, TE5/radial",Littelfuse 39215000000 (TE5) or 5x20 T500mA,FUSE_TE5,primary/MAINS
+1,J1,AC 230V IN,Screw terminal 2p 5.08mm L/N input,Phoenix 1935161 / generic 5.08mm,SCREW2,primary/MAINS
+1,J2,5V OUT,Screw terminal 2p 5.08mm 5V/GND output,generic 5.08mm 2p,SCREW2,secondary
+1,L1,1mH,Common EMI filter inductor 1 mH radial,Bourns RLB0913-102KL / Fastron 09HCP-102,IND_RADIAL_P5,primary/MAINS
+1,L2,4.7uH,VDD ripple filter inductor,0805 4.7uH / CDRH2D,L0805,primary/MAINS
+1,L3,4.7uH,Output LC filter inductor (carries Iout),Coilcraft MSS/ Bourns SRR 4.7uH >1A,IND_RADIAL_P5,secondary
+1,R1,10R 1W,"Inrush limiter / fusible, 10R 1W flameproof",Vishay ROX1SJ10R,AXIAL_10,primary/MAINS
+1,R2,220k,RCD clamp resistor 220k 1/2W,Panasonic ERJ or axial 220k 0.5W,AXIAL_7,primary/MAINS
+1,R3,220k 1W,HV bleeder (discharges bulk caps on unplug),Vishay CMF/PR01 220k 1W,AXIAL_10,primary/MAINS
+1,R4,15k,LIM current-limit set resistor,0603/0805 15k 1%,R0805,primary/MAINS
+1,R5,6.8k,COMP loop compensation series R,0805 6.8k,R0805,primary/MAINS
+1,R6,10k 1%,Feedback divider top (VOUT->FBMID),0805 10k 1%,R0805,secondary
+1,R7,10k 1%,Feedback divider bottom (FBMID->SGND) -> 4.99 V,0805 10k 1%,R0805,secondary
+1,R8,1k,Opto LED series resistor (sets loop gain),0805 1k,R0805,secondary
+1,R9,1k,TL431 cathode bias resistor,0805 1k,R0805,secondary
+1,RV1,S14K275,"MOV varistor 275 VAC, 14 mm disc",TDK B72214S0271K101 / Littelfuse V275LA4,MOV_D14,primary/MAINS
+1,T1,Myrra 74001,"Flyback transformer E16, Lp=3.0mH, Np:Ns=17.25, aux 20T",Myrra 74001,XFMR_E16_74001,primary/MAINS
+1,U1,VIPer06HN,"Off-line PWM converter, 800V, DIP-7",STMicroelectronics VIPER06HN,DIP7,primary/MAINS
+1,U2,TS432 (TL431),"Adjustable shunt reference 2.5 V, SOT-23",STMicroelectronics TS432AILT,SOT23,secondary
+1,U3,SFH6106,"Optocoupler, CTR 63-125%, DIP-4 (bridges barrier)",Vishay SFH6106-2T,DIP4,primary/MAINS
